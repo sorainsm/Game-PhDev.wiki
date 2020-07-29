@@ -13,7 +13,7 @@ The underlying challenge jutsu information that they rely on will be linked as w
 
 # Resources Used In This Project
 ## Continuous Integration and Build Testing Resources
-Continuous Integration support is provided by [TravisCI](travis-ci.com)
+Continuous Integration support is provided by [TravisCI](https://travis-ci.com)
 
 Getting Unity to work with GitHub and TravisCI relied on the existing code work of [kevinta893's getting TravisCI to work with Unity 2017 repository](https://github.com/kevinta893/unity3d-travis-ci).
 
